@@ -4,8 +4,9 @@ V1.1（2027-01-01）　製作：MSUN
 
 把 1986 年的紅白機遊戲《かんしゃく玉投げカン太郎の東海道五十三次》，用浮世繪風格即時重畫的網頁播放器。遊戲玩法和原版相同，角色保留像素風格，沿途的山、海、城、橋和房子換成了浮世繪風格的風景。
 
-![京都到吉田的風景](Kantarou_HD_Scenery_1_20270101_v1.1.jpg)
-![二川到日本橋的風景](Kantarou_HD_Scenery_2_20270101_v1.1.jpg)
+<img width="2100" height="1959" alt="7a4f0a5c-46cf-417d-8c48-1759139de94a" src="https://github.com/user-attachments/assets/72ace765-8f64-47df-9460-4dd7b86fda5a" />
+<img width="2100" height="1959" alt="0103b47b-51c2-4c39-b1a9-35b0cf3df270" src="https://github.com/user-attachments/assets/6350c6a9-4429-48aa-b415-f7052c61aba0" />
+
 
 > **本程式不含遊戲 ROM，也不提供下載。請自行準備 ROM，並請不要在這裡索取或分享。**
 
